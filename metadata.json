@@ -1,0 +1,8 @@
+
+{
+  "name": "NyayaSetu - The Bridge to Legal Ease",
+  "description": "An AI-powered legal aid platform simplifying legal access for Indians through lawyer connection, document summaries, templates, and vernacular support.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
